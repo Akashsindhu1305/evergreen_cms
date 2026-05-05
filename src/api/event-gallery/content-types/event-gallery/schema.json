@@ -1,0 +1,56 @@
+{
+  "kind": "collectionType",
+  "collectionName": "event_galleries",
+  "info": {
+    "singularName": "event-gallery",
+    "pluralName": "event-galleries",
+    "displayName": "EventGallery"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "catering",
+        "hindu",
+        "muslim",
+        "christian",
+        "sangeet",
+        "reception",
+        "birthday",
+        "nooluket",
+        "baptism",
+        "haldi",
+        "mehandi",
+        "dj",
+        "maduramveppu"
+      ]
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "videos": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}
